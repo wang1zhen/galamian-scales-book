@@ -1,0 +1,5 @@
+\chapter{Cello}
+
+Range: C2--C5. Bass and tenor clefs are used.
+
+\lilypondfile[staffsize=16,line-width=150\mm]{cello.ly}

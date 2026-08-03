@@ -1,10 +1,13 @@
-\documentclass[en,fancy,11pt]{elegantbook}
+\documentclass[en,simple,black,normal,onecol,hang,11pt]{elegantbook}
 
-\title{Three-Octave C Major Scales}
-\subtitle{Galamian-Turn Studies for Violin, Viola, and Cello}
-\author{LilyPond Workbench}
+\title{Galamian Scales}
+\subtitle{Scale and Arpeggio Exercises}
+\author{WANG Yizhen}
 \date{August 2026}
 \version{1.0}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.4\baselineskip}
 
 \begin{document}
 
@@ -13,13 +16,11 @@
   \vspace*{0.22\textheight}
   {\color{main}\rule{0.65\textwidth}{1.2pt}\par}
   \vspace{2.2em}
-  {\Huge\bfseries Three-Octave C Major Scales\par}
+  {\Huge\bfseries Galamian Scales\par}
   \vspace{1.2em}
-  {\Large Galamian-Turn Studies\par}
-  \vspace{0.5em}
-  {\large for Violin, Viola, and Cello\par}
+  {\Large Scale and Arpeggio Exercises\par}
   \vfill
-  {\large LilyPond Workbench\par}
+  {\large WANG Yizhen\par}
   \vspace{0.5em}
   {August 2026\par}
   \vspace{2em}
@@ -27,50 +28,11 @@
 \end{titlepage}
 \frontmatter
 \tableofcontents
+\input{chapters/preface.lytex}
 
 \mainmatter
-\chapter{How to Use This Book}
-
-Each study spans three octaves and uses the Galamian-style opening turn
-$1$--$3$--$2$--$1$: in C major, \textbf{C--E--D--C}. The descending half
-finishes with the mirrored return \textbf{C--E--D--C}, followed by a final
-tonic. The six exercise measures contain forty-eight eighth notes, grouped
-into eight-note slurs; the last whole note is the resolution.
-
-Begin slowly with an even tone. Keep every group rhythmically balanced, then
-increase the metronome marking only when the turn and each position change
-remain relaxed. The clef changes in the viola and cello editions are placed
-to keep ledger lines readable.
-
-\begin{note}
-The slurs show one practical eight-note bow grouping. They may also be used as
-phrasing groups while practising separate bows.
-\end{note}
-
-\chapter{Violin}
-
-Range: C4--C7. Read throughout in treble clef.
-
-\lilypondfile[staffsize=16,line-width=150\mm]{violin.ly}
-
-\chapter{Viola}
-
-Range: C3--C6. Alto and treble clefs are used.
-
-\lilypondfile[staffsize=16,line-width=150\mm]{viola.ly}
-
-\chapter{Cello}
-
-Range: C2--C5. Bass and tenor clefs are used.
-
-\lilypondfile[staffsize=16,line-width=150\mm]{cello.ly}
-
-\backmatter
-\chapter{Practice Notes}
-
-Repeat the complete pattern at progressively faster subdivisions while
-preserving the same pulse. Listen for a centred tonic at both ends, matching
-intonation on repeated pitch classes across octaves, and an unaccented change
-of bow between each eight-note group.
+\input{chapters/violin.lytex}
+\input{chapters/viola.lytex}
+\input{chapters/cello.lytex}
 
 \end{document}
