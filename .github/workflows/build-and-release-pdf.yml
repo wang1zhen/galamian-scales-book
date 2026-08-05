@@ -15,20 +15,14 @@ concurrency:
 
 jobs:
   build-and-release:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     timeout-minutes: 30
 
     steps:
       - name: Check out the book
         uses: actions/checkout@v6
 
-      - name: Check out LilyPond Workbench
-        uses: actions/checkout@v6
-        with:
-          repository: wang1zhen/lilypond-workbench
-          path: lilypond-workbench
-
-      - name: Install LilyPond and LaTeX
+      - name: Install build dependencies
         run: |
           sudo apt-get update
           sudo apt-get install --yes --no-install-recommends \
@@ -41,21 +35,28 @@ jobs:
             texlive-latex-extra \
             texlive-luatex
 
-      - name: Set up uv
-        uses: astral-sh/setup-uv@08807647e7069bb48b6ef5acd8ec9567f424441b # v8.1.0
-        with:
-          enable-cache: true
-          cache-dependency-glob: lilypond-workbench/uv.lock
-          python-version: "3.12"
-
-      - name: Install LilyPond Workbench dependencies
-        run: uv sync --project lilypond-workbench --frozen --no-dev
+      - name: Verify build tools
+        run: |
+          lilypond --version
+          lilypond-book --version
+          lualatex --version
+          latexmk --version
 
       - name: Build the complete book
         run: |
-          uv run --project lilypond-workbench --frozen python \
-            lilypond-workbench/scripts/workbench.py build-document \
-            galamian-scales.lytex --output-dir build/book
+          mkdir --parents build/book
+          lilypond-book \
+            --pdf \
+            --latex-program=lualatex \
+            --output=build/book \
+            galamian-scales.lytex
+          cd build/book
+          TEXINPUTS="$GITHUB_WORKSPACE//:" \
+            latexmk \
+              -lualatex \
+              -interaction=nonstopmode \
+              -halt-on-error \
+              galamian-scales.tex
 
       - name: Prepare release asset
         run: cp build/book/galamian-scales.pdf Galamian-Scales.pdf

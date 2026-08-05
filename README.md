@@ -16,8 +16,6 @@ additional final tonic.
 
 - LilyPond 2.24.x; the sources target LilyPond 2.24.4.
 - LuaLaTeX and `latexmk` for the complete book.
-- A local checkout of `lilypond-workbench`, including its uv-managed Python
-  environment.
 
 `elegantbook.cls` is vendored from ElegantBook 4.7, so no system-wide
 ElegantBook installation is required. Its LPPL license is preserved as
@@ -25,25 +23,32 @@ ElegantBook installation is required. Its LPPL license is preserved as
 
 ## Build
 
-Set `WORKBENCH_DIR` to the `lilypond-workbench` checkout, then run all Python
-commands through uv:
-
 ```sh
-WORKBENCH_DIR=../lilypond-workbench
+mkdir -p build/book
 
-uv run --project "$WORKBENCH_DIR" python \
-  "$WORKBENCH_DIR/scripts/workbench.py" build-document \
-  galamian-scales.lytex --output-dir build/book
+lilypond-book \
+  --pdf \
+  --latex-program=lualatex \
+  --output=build/book \
+  galamian-scales.lytex
+
+cd build/book
+TEXINPUTS="../..//:" \
+  latexmk \
+    -lualatex \
+    -interaction=nonstopmode \
+    -halt-on-error \
+    galamian-scales.tex
 ```
 
 The finished book is written to `build/book/galamian-scales.pdf`.
 
 ## Continuous PDF release
 
-Every push to `main` runs the complete LilyPond/LuaLaTeX build on GitHub
-Actions. A successful build replaces `Galamian-Scales.pdf` in the rolling
-`continuous` prerelease. The workflow can also be started manually from the
-Actions tab.
+Every push to `main` runs the same native LilyPond/LuaLaTeX build on Ubuntu
+26.04 in GitHub Actions. A successful build replaces `Galamian-Scales.pdf` in
+the rolling `continuous` prerelease. The workflow can also be started manually
+from the Actions tab.
 
 ## Sources
 
