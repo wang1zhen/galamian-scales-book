@@ -1,5 +1,0 @@
-\chapter{Violin}
-
-Range: C4--C7. Read throughout in treble clef.
-
-\lilypondfile[staffsize=16,line-width=150\mm]{violin.ly}

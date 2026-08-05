@@ -4,12 +4,26 @@
 \subtitle{Scale and Arpeggio Exercises}
 \author{WANG Yizhen}
 \date{August 2026}
-\version{1.0}
+\version{0.1}
+
+\hypersetup{
+  pdftitle={Galamian Scales},
+  pdfauthor={WANG Yizhen},
+  pdfsubject={Scale and Arpeggio Exercises}
+}
+
+% Chapters restart within each instrumental Part, while PDF destinations
+% remain unique across the whole book.
+\renewcommand*{\theHchapter}{\arabic{part}.\arabic{chapter}}
 
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0.4\baselineskip}
 
 \begin{document}
+
+% The title and contents pages are deliberately unnumbered. Page anchors are
+% enabled only when the Preface begins at roman page i.
+\hypersetup{pageanchor=false}
 
 \begin{titlepage}
   \centering
@@ -26,13 +40,52 @@
   \vspace{2em}
   {\color{main}\rule{0.65\textwidth}{1.2pt}\par}
 \end{titlepage}
-\frontmatter
+\pagenumbering{gobble}
 \tableofcontents
-\input{chapters/preface.lytex}
+\clearpage
+\frontmatter
+\hypersetup{pageanchor=true}
+\input{lytex/00-frontmatter/01-preface.lytex}
 
 \mainmatter
-\input{chapters/violin.lytex}
-\input{chapters/viola.lytex}
-\input{chapters/cello.lytex}
+
+\part{Violin}
+\setcounter{chapter}{0}
+\input{lytex/01-violin/01-scales-in-one-position.lytex}
+\input{lytex/01-violin/02-scales-on-one-string.lytex}
+\input{lytex/01-violin/03-three-octave-scales.lytex}
+\input{lytex/01-violin/04-scales-varied-length-groups.lytex}
+\input{lytex/01-violin/05-four-octave-scales.lytex}
+\input{lytex/01-violin/06-arpeggios-in-one-position.lytex}
+\input{lytex/01-violin/07-three-octave-arpeggios.lytex}
+\input{lytex/01-violin/08-four-octave-arpeggios.lytex}
+\input{lytex/01-violin/09-arpeggios-on-one-string.lytex}
+\input{lytex/01-violin/10-broken-thirds.lytex}
+
+\part{Viola}
+\setcounter{chapter}{0}
+\input{lytex/02-viola/01-scales-in-one-position.lytex}
+\input{lytex/02-viola/02-scales-on-one-string.lytex}
+\input{lytex/02-viola/03-three-octave-scales.lytex}
+\input{lytex/02-viola/04-scales-varied-length-groups.lytex}
+\input{lytex/02-viola/05-four-octave-scales.lytex}
+\input{lytex/02-viola/06-arpeggios-in-one-position.lytex}
+\input{lytex/02-viola/07-three-octave-arpeggios.lytex}
+\input{lytex/02-viola/08-four-octave-arpeggios.lytex}
+\input{lytex/02-viola/09-arpeggios-on-one-string.lytex}
+\input{lytex/02-viola/10-broken-thirds.lytex}
+
+\part{Cello}
+\setcounter{chapter}{0}
+\input{lytex/03-cello/01-scales-in-one-position.lytex}
+\input{lytex/03-cello/02-scales-on-one-string.lytex}
+\input{lytex/03-cello/03-three-octave-scales.lytex}
+\input{lytex/03-cello/04-scales-varied-length-groups.lytex}
+\input{lytex/03-cello/05-four-octave-scales.lytex}
+\input{lytex/03-cello/06-arpeggios-in-one-position.lytex}
+\input{lytex/03-cello/07-three-octave-arpeggios.lytex}
+\input{lytex/03-cello/08-four-octave-arpeggios.lytex}
+\input{lytex/03-cello/09-arpeggios-on-one-string.lytex}
+\input{lytex/03-cello/10-broken-thirds.lytex}
 
 \end{document}

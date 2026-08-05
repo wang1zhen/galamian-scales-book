@@ -1,10 +1,16 @@
 # Galamian Scales
 
-Three-octave C-major scale studies for violin, viola, and cello, using a
-Galamian-style `1–3–2–1` turn. The three LilyPond scores are assembled into an
-ElegantBook document with `lilypond-book` and LuaLaTeX. The front matter also
-includes Ivan Galamian and Frederick Neumann's original English preface with
-its bowing and rhythm examples.
+An ElegantBook/LilyPond edition of Galamian scale and arpeggio exercises for
+violin, viola, and cello. The front matter includes Ivan Galamian and Frederick
+Neumann's original English preface with its bowing and rhythm examples.
+
+This is a work-in-progress version 0.1. The Preface and Violin Chapter 3 are
+currently engraved; the remaining Violin chapters and all Viola and Cello
+chapters are placeholders.
+
+The completed Violin three-octave scales use the scale-degree form
+`132123456712 | 345671234567 | 176543217654 | 321765432132`, without an
+additional final tonic.
 
 ## Requirements
 
@@ -26,24 +32,18 @@ commands through uv:
 WORKBENCH_DIR=../lilypond-workbench
 
 uv run --project "$WORKBENCH_DIR" python \
-  "$WORKBENCH_DIR/scripts/workbench.py" batch-render . \
-  --pattern '*.ly' --jobs 3 --output-dir build/scores
-
-uv run --project "$WORKBENCH_DIR" python \
   "$WORKBENCH_DIR/scripts/workbench.py" build-document \
   galamian-scales.lytex --output-dir build/book
 ```
 
-The finished book is written to `build/book/galamian-scales.pdf`. Individual
-score PDFs and MIDI files are written to `build/scores/`.
+The finished book is written to `build/book/galamian-scales.pdf`.
 
 ## Sources
 
-- `violin.ly`: C4–C7, treble clef.
-- `viola.ly`: C3–C6, alto and treble clefs.
-- `cello.ly`: C2–C5, bass and tenor clefs.
-- `ly/`: the 16 LilyPond snippets and shared engraving defaults used by the
-  preface.
-- `chapters/`: the Preface, Violin, Viola, and Cello document sections.
+- `ly/00-frontmatter/`: Preface snippets, numbered by first appearance.
+- `ly/01-violin/`: completed Violin snippets, grouped and numbered by chapter.
+- `ly/shared/`: shared engraving defaults used by Preface and instrument chapters.
+- `lytex/`: Preface and instrument chapter sources, including the current TBD
+  placeholders, ordered by Part and Chapter.
 - `galamian-scales.lytex`: the ElegantBook/LilyPond-book entry point and
   document-wide configuration.
