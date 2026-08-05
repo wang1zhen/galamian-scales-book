@@ -27,6 +27,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install --yes --no-install-recommends \
             biber \
+            fonts-texgyre \
             latexmk \
             lilypond \
             texlive-bibtex-extra \
