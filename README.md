@@ -38,6 +38,13 @@ uv run --project "$WORKBENCH_DIR" python \
 
 The finished book is written to `build/book/galamian-scales.pdf`.
 
+## Continuous PDF release
+
+Every push to `main` runs the complete LilyPond/LuaLaTeX build on GitHub
+Actions. A successful build replaces `Galamian-Scales.pdf` in the rolling
+`continuous` prerelease. The workflow can also be started manually from the
+Actions tab.
+
 ## Sources
 
 - `ly/00-frontmatter/`: Preface snippets, numbered by first appearance.
