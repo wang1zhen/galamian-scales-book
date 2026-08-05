@@ -9,13 +9,11 @@
 
     des4 f ees des ees f ges aes bes c des ees
     \bar "|"
-    \clef treble
-    f ges aes bes c des ees f ges aes bes c
+    f ges aes bes c des ees \clef treble f ges aes bes c
     \bar "|"
     \break
-    des c bes aes ges f ees des c bes aes ges
+    des c bes aes ges f \clef alto ees des c bes aes ges
     \bar "|"
-    \clef alto
     f ees des c bes aes ges f ees des f ees
     \bar "||"
   }

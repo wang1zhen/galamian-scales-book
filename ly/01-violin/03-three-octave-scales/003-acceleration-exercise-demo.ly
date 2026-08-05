@@ -20,16 +20,13 @@
   \context {
     \Staff
     \override Clef.full-size-change = ##t
-    \override StaffSymbol.thickness = #0.55
     \override TimeSignature.font-size = #-0.45
-    \override Clef.font-size = #-0.45
-    \override KeySignature.font-size = #-0.35
   }
 }
 
 % Each system uses the four groups of twelve moving notes from the complete
 % Galamian three-octave form. The extra final tonic is omitted here. The note
-% value accelerates from eighths to thirty-seconds.
+% value accelerates from quarters to thirty-seconds.
 
 \score {
   \new Staff \relative c'' {
@@ -37,9 +34,37 @@
     \key g \major
     \numericTimeSignature
 
-    % Eighth notes: four notes per bow.
+    % Quarter notes: slur each pair. Mark alternating bow directions on the
+    % first six notes, then continue similarly.
     \time 2/4
-    g,8( b a g) | a( b c d) |
+    g,4^\downbow( b^\upbow) | a^\downbow( g^\upbow) |
+    a^\downbow( b^\upbow) | c^\markup \italic "sim."( d) |
+    e( fis) | g( a) | b( c) | d( e) |
+    fis( g) | a( b) |
+    c( d) | e( fis) |
+    g( fis) | e( d) |
+    c( b) | a( g) | fis( e) | d( c) |
+    b( a) | g( fis) |
+    e( d) | c( b) | a4( g) | b( a) \bar "||"
+    \set Timing.measurePosition = #(ly:make-moment 0)
+    \break
+
+    % Quarter-note triplets: one three-note bow per measure.
+    \tuplet 3/2 { g4( b a) } |
+    \tuplet 3/2 { g( a b) } |
+    \tuplet 3/2 { c( d e) } | \tuplet 3/2 { fis( g a) } |
+    \tuplet 3/2 { b( c d) } | \tuplet 3/2 { e( fis g) } |
+    \tuplet 3/2 { a( b c) } | \tuplet 3/2 { d( e fis) } |
+    \tuplet 3/2 { g( fis e) } | \tuplet 3/2 { d( c b) } |
+    \tuplet 3/2 { a( g fis) } | \tuplet 3/2 { e( d c) } |
+    \tuplet 3/2 { b( a g) } | \tuplet 3/2 { fis( e d) } |
+    \tuplet 3/2 { c( b a) } | \tuplet 3/2 { g( b a) }
+    \bar "||"
+    \set Timing.measurePosition = #(ly:make-moment 0)
+    \break
+
+    % Eighth notes: four notes per bow.
+    g8( b a g) | a( b c d) |
     e( fis g a) | b( c d e) |
     fis( g a b) |
     c( d e fis) |
@@ -50,7 +75,9 @@
     \set Timing.measurePosition = #(ly:make-moment 0)
     \break
 
-    % Eighth-note triplets: three notes per bow.
+    % Eighth-note triplets: three notes per bow, two triplets per measure.
+    \undo \omit TupletNumber
+    \undo \omit TupletBracket
     \tuplet 3/2 { g8( b a) } \tuplet 3/2 { g( a b) } |
     \omit TupletNumber
     \omit TupletBracket

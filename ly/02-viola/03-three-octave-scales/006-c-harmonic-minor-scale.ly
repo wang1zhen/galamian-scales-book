@@ -9,13 +9,11 @@
 
     c4 ees d c d ees f g aes b c d
     \bar "|"
-    \clef treble
-    ees f g aes b c d ees f g aes b
+    ees f g aes b c d ees \clef treble f g aes b
     \bar "|"
     \break
-    c b aes g f ees d c b aes g f
+    c b aes g f \clef alto ees d c b aes g f
     \bar "|"
-    \clef alto
     ees d c b aes g f ees d c ees d
     \bar "||"
   }

@@ -21,9 +21,5 @@
     \Staff
     \override Clef.full-size-change = ##t
     \remove "Time_signature_engraver"
-    \override StaffSymbol.thickness = #0.55
-    \override BarLine.hair-thickness = #0.65
-    \override Clef.font-size = #-0.5
-    \override KeySignature.font-size = #-0.35
   }
 }

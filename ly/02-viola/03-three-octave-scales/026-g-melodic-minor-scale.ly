@@ -9,13 +9,11 @@
 
     g4 bes a g a bes c d e! fis g a
     \bar "|"
-    \clef treble
-    bes c d e! fis g a bes c d e! fis
+    bes c d e! \clef treble fis g a bes c d e! fis
     \bar "|"
     \break
-    g f ees d c bes a g f ees d c
+    g f ees d c bes a g f \clef alto ees d c
     \bar "|"
-    \clef alto
     bes a g f ees d c bes a g bes a
     \bar "||"
   }

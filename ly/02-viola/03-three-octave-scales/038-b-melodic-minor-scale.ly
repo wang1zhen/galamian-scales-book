@@ -9,13 +9,11 @@
 
     b4 d cis b cis d e fis gis ais b cis
     \bar "|"
-    \clef treble
-    d e fis gis ais b cis d e fis gis ais
+    d e \clef treble fis gis ais b cis d e fis gis ais
     \bar "|"
     \break
-    b a g fis e d cis b a g fis e
+    b a g fis e d cis b a g fis \clef alto e
     \bar "|"
-    \clef alto
     d cis b a g fis e d cis b d cis
     \bar "||"
   }

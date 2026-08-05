@@ -9,13 +9,11 @@
 
     a4 c b a b c d e f gis a b
     \bar "|"
-    \clef treble
-    c d e f gis a b c d e f gis
+    c d e \clef treble f gis a b c d e f gis
     \bar "|"
     \break
-    a gis f e d c b a gis f e d
+    a gis f e d c b a gis f \clef alto e d
     \bar "|"
-    \clef alto
     c b a gis f e d c b a c b
     \bar "||"
   }

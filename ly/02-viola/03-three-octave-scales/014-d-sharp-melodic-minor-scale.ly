@@ -9,13 +9,11 @@
 
     dis4 fis eis dis eis fis gis ais bis cisis dis eis
     \bar "|"
-    \clef treble
-    fis gis ais bis cisis dis eis fis gis ais bis cisis
+    fis gis ais bis cisis dis \clef treble eis fis gis ais bis cisis
     \bar "|"
     \break
-    dis cis b ais gis fis eis dis cis b ais gis
+    dis cis b ais gis fis eis \clef alto dis cis b ais gis
     \bar "|"
-    \clef alto
     fis eis dis cis b ais gis fis eis dis fis eis
     \bar "||"
   }
