@@ -4,6 +4,7 @@
 \layout {
   \context {
     \Staff
+    \override Clef.full-size-change = ##t
     \remove "Clef_engraver"
     \override TimeSignature.font-size = #-0.4
     \override TupletNumber.font-size = #-2

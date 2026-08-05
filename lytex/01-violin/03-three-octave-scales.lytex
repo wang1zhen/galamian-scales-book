@@ -14,6 +14,9 @@
   \par\noindent\textit{#1}\par\nobreak\vspace{0.4mm}%
 }
 
+\newcommand{\ScaleFlat}{\ensuremath{\flat}}
+\newcommand{\ScaleSharp}{\ensuremath{\sharp}}
+
 % lilypond-book normally separates systems with a forced line break, which
 % produces underfull boxes for embedded scores. Separate them as paragraphs
 % and retain a small, consistent vertical gap instead.
@@ -84,7 +87,7 @@ with the eighth notes.
 
 \ScaleExampleGap
 
-\ScaleExampleName{Ab Major}
+\ScaleExampleName{A\ScaleFlat{} Major}
 \lilypondfile[
   staffsize=11.5,
   line-width=170\mm
@@ -92,7 +95,7 @@ with the eighth notes.
 
 \ScaleExampleGap
 
-\ScaleExampleName{G\# Melodic Minor}
+\ScaleExampleName{G\ScaleSharp{} Melodic Minor}
 \lilypondfile[
   staffsize=11.5,
   line-width=170\mm
@@ -100,7 +103,7 @@ with the eighth notes.
 
 \ScaleExampleGap
 
-\ScaleExampleName{G\# Harmonic Minor}
+\ScaleExampleName{G\ScaleSharp{} Harmonic Minor}
 \lilypondfile[
   staffsize=11.5,
   line-width=170\mm
@@ -132,7 +135,7 @@ with the eighth notes.
 
 \ScaleExampleGap
 
-\ScaleExampleName{Bb Major}
+\ScaleExampleName{B\ScaleFlat{} Major}
 \lilypondfile[
   staffsize=11.5,
   line-width=170\mm
@@ -140,7 +143,7 @@ with the eighth notes.
 
 \ScaleExampleGap
 
-\ScaleExampleName{A\# Melodic Minor}
+\ScaleExampleName{A\ScaleSharp{} Melodic Minor}
 \lilypondfile[
   staffsize=11.5,
   line-width=170\mm
@@ -148,7 +151,7 @@ with the eighth notes.
 
 \ScaleExampleGap
 
-\ScaleExampleName{A\# Harmonic Minor}
+\ScaleExampleName{A\ScaleSharp{} Harmonic Minor}
 \lilypondfile[
   staffsize=11.5,
   line-width=170\mm
@@ -204,7 +207,7 @@ with the eighth notes.
 
 \clearpage
 
-\ScaleExampleName{Db Major}
+\ScaleExampleName{D\ScaleFlat{} Major}
 \lilypondfile[
   staffsize=11.5,
   line-width=170\mm
@@ -212,7 +215,7 @@ with the eighth notes.
 
 \ScaleExampleGap
 
-\ScaleExampleName{C\# Melodic Minor}
+\ScaleExampleName{C\ScaleSharp{} Melodic Minor}
 \lilypondfile[
   staffsize=11.5,
   line-width=170\mm
@@ -220,7 +223,7 @@ with the eighth notes.
 
 \ScaleExampleGap
 
-\ScaleExampleName{C\# Harmonic Minor}
+\ScaleExampleName{C\ScaleSharp{} Harmonic Minor}
 \lilypondfile[
   staffsize=11.5,
   line-width=170\mm
@@ -252,7 +255,7 @@ with the eighth notes.
 
 \clearpage
 
-\ScaleExampleName{Eb Major}
+\ScaleExampleName{E\ScaleFlat{} Major}
 \lilypondfile[
   staffsize=11.5,
   line-width=170\mm
@@ -260,7 +263,7 @@ with the eighth notes.
 
 \ScaleExampleGap
 
-\ScaleExampleName{D\# Melodic Minor}
+\ScaleExampleName{D\ScaleSharp{} Melodic Minor}
 \lilypondfile[
   staffsize=11.5,
   line-width=170\mm
@@ -268,7 +271,7 @@ with the eighth notes.
 
 \ScaleExampleGap
 
-\ScaleExampleName{D\# Harmonic Minor}
+\ScaleExampleName{D\ScaleSharp{} Harmonic Minor}
 \lilypondfile[
   staffsize=11.5,
   line-width=170\mm
@@ -324,7 +327,7 @@ with the eighth notes.
 
 \ScaleExampleGap
 
-\ScaleExampleName{F\# Major}
+\ScaleExampleName{F\ScaleSharp{} Major}
 \lilypondfile[
   staffsize=11.5,
   line-width=170\mm
@@ -332,7 +335,7 @@ with the eighth notes.
 
 \ScaleExampleGap
 
-\ScaleExampleName{F\# Melodic Minor}
+\ScaleExampleName{F\ScaleSharp{} Melodic Minor}
 \lilypondfile[
   staffsize=11.5,
   line-width=170\mm
@@ -340,7 +343,7 @@ with the eighth notes.
 
 \ScaleExampleGap
 
-\ScaleExampleName{F\# Harmonic Minor}
+\ScaleExampleName{F\ScaleSharp{} Harmonic Minor}
 \lilypondfile[
   staffsize=11.5,
   line-width=170\mm

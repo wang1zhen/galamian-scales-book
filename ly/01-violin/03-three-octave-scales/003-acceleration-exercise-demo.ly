@@ -19,6 +19,7 @@
   }
   \context {
     \Staff
+    \override Clef.full-size-change = ##t
     \override StaffSymbol.thickness = #0.55
     \override TimeSignature.font-size = #-0.45
     \override Clef.font-size = #-0.45

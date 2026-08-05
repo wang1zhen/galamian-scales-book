@@ -4,11 +4,11 @@ An ElegantBook/LilyPond edition of Galamian scale and arpeggio exercises for
 violin, viola, and cello. The front matter includes Ivan Galamian and Frederick
 Neumann's original English preface with its bowing and rhythm examples.
 
-This is a work-in-progress version 0.1. The Preface and Violin Chapter 3 are
-currently engraved; the remaining Violin chapters and all Viola and Cello
-chapters are placeholders.
+This is a work-in-progress version 0.2. The Preface and Chapter 3 for violin,
+viola, and cello are currently engraved; the remaining chapters are
+placeholders.
 
-The completed Violin three-octave scales use the scale-degree form
+The completed three-octave scales use the scale-degree form
 `132123456712 | 345671234567 | 176543217654 | 321765432132`, without an
 additional final tonic.
 
@@ -41,7 +41,8 @@ The finished book is written to `build/book/galamian-scales.pdf`.
 ## Sources
 
 - `ly/00-frontmatter/`: Preface snippets, numbered by first appearance.
-- `ly/01-violin/`: completed Violin snippets, grouped and numbered by chapter.
+- `ly/01-violin/`, `ly/02-viola/`, `ly/03-cello/`: instrument snippets,
+  grouped and numbered by chapter.
 - `ly/shared/`: shared engraving defaults used by Preface and instrument chapters.
 - `lytex/`: Preface and instrument chapter sources, including the current TBD
   placeholders, ordered by Part and Chapter.

@@ -6,4 +6,8 @@
     \Score
     \omit BarNumber
   }
+  \context {
+    \Staff
+    \override Clef.full-size-change = ##t
+  }
 }

@@ -1,28 +1,4 @@
 \version "2.24.4"
-\include "ly/shared/violin-three-octave-scales.ily"
+\include "ly/shared/three-octave-scale-example.ily"
 
-% Shared engraving settings for every stemless three-octave scale example.
-% The pitch material remains in the numbered chapter files.
-
-\paper {
-  system-system-spacing = #'((basic-distance . 11.5)
-                             (minimum-distance . 8.0)
-                             (padding . 0.5)
-                             (stretchability . 0))
-}
-
-\layout {
-  \context {
-    \Score
-    \override SpacingSpanner.uniform-stretching = ##t
-    \override BarNumber.stencil = ##f
-  }
-  \context {
-    \Staff
-    \remove "Time_signature_engraver"
-    \override StaffSymbol.thickness = #0.55
-    \override BarLine.hair-thickness = #0.65
-    \override Clef.font-size = #-0.5
-    \override KeySignature.font-size = #-0.35
-  }
-}
+% Compatibility entry point retained for the existing Violin Chapter 3 files.
