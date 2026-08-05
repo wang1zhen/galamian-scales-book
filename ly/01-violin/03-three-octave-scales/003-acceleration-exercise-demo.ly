@@ -41,7 +41,7 @@
     a^\downbow( b^\upbow) | c^\markup \italic "sim."( d) |
     e( fis) | g( a) | b( c) | d( e) |
     fis( g) | a( b) |
-    c( d) | e( fis) |
+    c( d) | e( fis) | \break
     g( fis) | e( d) |
     c( b) | a( g) | fis( e) | d( c) |
     b( a) | g( fis) |
@@ -54,7 +54,7 @@
     \tuplet 3/2 { g( a b) } |
     \tuplet 3/2 { c( d e) } | \tuplet 3/2 { fis( g a) } |
     \tuplet 3/2 { b( c d) } | \tuplet 3/2 { e( fis g) } |
-    \tuplet 3/2 { a( b c) } | \tuplet 3/2 { d( e fis) } |
+    \tuplet 3/2 { a( b c) } | \tuplet 3/2 { d( e fis) } | \break
     \tuplet 3/2 { g( fis e) } | \tuplet 3/2 { d( c b) } |
     \tuplet 3/2 { a( g fis) } | \tuplet 3/2 { e( d c) } |
     \tuplet 3/2 { b( a g) } | \tuplet 3/2 { fis( e d) } |

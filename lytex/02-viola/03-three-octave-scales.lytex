@@ -26,10 +26,7 @@
 \end{tabular}
 \end{center}
 
-\vspace{1.5mm}
-
 \noindent Primary Patterns:\par
-\vspace{0.6mm}
 \begin{center}
   \lilypondfile[
     staffsize=11.2,
@@ -37,8 +34,6 @@
     ragged-right
   ]{ly/02-viola/03-three-octave-scales/001-primary-patterns.ly}
 \end{center}
-
-\vspace{2.0mm}
 
 In addition to these patterns, practice all three-octave scales with the
 \textit{Acceleration Exercise} as shown in the following example. In playing it make sure that
